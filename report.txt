@@ -1,0 +1,18 @@
+========== STUDENT REPORT CARDS ==========
+
+Student Name: Rahul
+Total Marks: 423.0 / 500
+Percentage: 84.60%
+Grade: A
+------------------------------------------
+Student Name: Priya
+Total Marks: 396.0 / 500
+Percentage: 79.20%
+Grade: B
+------------------------------------------
+Student Name: Amit
+Total Marks: 347.0 / 500
+Percentage: 69.40%
+Grade: C
+------------------------------------------
+Total valid students: 3
