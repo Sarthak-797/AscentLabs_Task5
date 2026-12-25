@@ -1,4 +1,3 @@
-package task5;
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.FileReader;
@@ -9,7 +8,7 @@ public class ReportCardGenerator {
 
     public static void main(String[] args) {
 
-        String inputFile = "task5/students.txt";
+        String inputFile = "students.txt";
         String outputFile = "report.txt";
 
         try (
