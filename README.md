@@ -60,12 +60,13 @@ Name,Mark1,Mark2,Mark3,Mark4,Mark5
 ```
 
 Example:
-
+```text
 Rahul,85,90,78,88,92
 Priya,92,88,95,90,96
 Amit,65,70,60,75,68
 Sneha,45,50,55,60,52
 Rohan,75,82,80,85,78
+```
 
 ## Sample Output
 
